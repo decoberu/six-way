@@ -1,0 +1,11 @@
+# 產生的輸出檔案
+output/
+
+# Python 暫存
+__pycache__/
+*.pyc
+*.pyo
+
+# 環境變數（避免洩漏 API Key）
+.env
+*.env
